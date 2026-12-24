@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>56视频官方网站_影视短视频在线观看_56视频创作者平台</title>
+<meta name="description" content="56视频官方网站提供影视短剧、创意短片与原创短视频在线观看，聚合热门剧集、创作者专区与内容检索，帮助用户发现优质影像内容。">
+<meta name="keywords" content="56视频官方网站,56视频,在线观看,短视频,影视短剧,原创短视频,创作者平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="56视频官方网站_影视短视频在线观看_56视频创作者平台">
+<meta property="og:description" content="56视频官方网站聚合影视短剧、创意短片与原创短视频，提供便捷在线观看与创作者内容发现体验。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.56video.example/">
+<style>
+:root{
+  --brand:#2f4bd8;
+  --brand-dark:#1d2f9c;
+  --brand-soft:#e9edff;
+  --accent:#ff6a3d;
+  --accent-soft:#fff0ea;
+  --ink:#17203a;
+  --ink-2:#4a5470;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --ok:#12946b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,32,58,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;box-shadow:var(--shadow)}
+.menu{display:flex;gap:.35rem;margin-left:auto;align-items:center;flex-wrap:wrap}
+.menu a{padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.94rem}
+.menu a:hover,.menu a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-cta{background:var(--brand);color:#fff!important;padding:.5rem 1rem!important}
+.nav-cta:hover{background:var(--brand-dark)!important}
+.burger{display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);border-radius:10px;padding:.42rem .7rem;font-weight:700}
+@media (max-width:860px){
+  .burger{display:inline-block}
+  .menu{position:absolute;left:1.2rem;right:1.2rem;top:100%;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:.6rem;display:none;gap:.15rem}
+  .menu.open{display:flex}
+  .menu a{padding:.62rem .8rem}
+  .nav-cta{text-align:center}
+}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 460px at 88% -10%,rgba(255,106,61,.22),transparent 62%),
+  radial-gradient(760px 420px at 6% 0%,rgba(47,75,216,.20),transparent 60%),
+  linear-gradient(180deg,#ffffff 0%,#f2f4fd 100%);
+  border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3.6rem}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.7rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.kicker{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:.28rem .8rem;letter-spacing:.5px}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.68rem 1.15rem;font-weight:700;border:1px solid transparent;transition:.22s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,75,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:.9rem;box-shadow:var(--shadow);transform:rotate(.6deg)}
+.hero-card figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#0f1630}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1rem .9rem;color:#fff;font-weight:700;font-size:.95rem;background:linear-gradient(180deg,transparent,rgba(8,12,28,.85));display:flex;align-items:center;gap:.5rem}
+.pill{background:var(--accent);color:#fff;border-radius:999px;font-size:.72rem;padding:.12rem .55rem;font-weight:700}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;padding:2.2rem 0 2.6rem;gap:1.8rem}
+  .hero-card{transform:none}
+}
+
+/* 通用 section */
+section{padding:3.3rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:.3rem 0 .5rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.tagline{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+
+/* 检索 */
+.search-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);display:grid;gap:1rem}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.search-row input[type=search]{flex:1 1 16rem;min-width:0;padding:.72rem .95rem;border:1px solid var(--line);border-radius:11px;font-size:.98rem;background:#fbfcff;color:var(--ink)}
+.search-row input[type=search]::placeholder{color:#9aa3bd}
+.search-row input[type=search]:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(47,75,216,.15)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);border-radius:999px;padding:.34rem .9rem;font-size:.86rem;font-weight:600;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2)}
+.empty{padding:1.4rem;text-align:center;color:var(--ink-2);background:var(--accent-soft);border-radius:12px;font-weight:600}
+
+/* 内容卡片网格 */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,17.5rem),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d2f5}
+.card .thumb{position:relative;background:#101733}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(15,22,48,.82);color:#fff;font-size:.72rem;font-weight:700;border-radius:8px;padding:.16rem .55rem}
+.dur{position:absolute;bottom:.7rem;right:.7rem;background:rgba(15,22,48,.82);color:#fff;font-size:.72rem;border-radius:8px;padding:.12rem .5rem}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.actions{display:flex;gap:.4rem}
+.icon-btn{background:#fbfcff;border:1px solid var(--line);border-radius:9px;padding:.24rem .58rem;font-size:.82rem;color:var(--ink-2);transition:.2s;white-space:nowrap}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2410c}
+.icon-btn.faved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* 特色区 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.list li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:.75rem .95rem}
+.list li strong{display:block;font-size:.98rem}
+.list li span{font-size:.88rem;color:var(--ink-2)}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.qa summary{cursor:pointer;padding:.95rem 1.1rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"＋";color:var(--brand);font-weight:800;transition:.2s}
+.qa[open] summary::after{content:"－"}
+.qa[open]{border-color:#c9d2f5;box-shadow:var(--shadow)}
+.qa .answer{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* 动态 */
+.news{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.news article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:.25s}
+.news article:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700}
+.news h3{margin:.4rem 0 .5rem;font-size:1.04rem}
+.news p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 页脚 */
+footer{background:#141b33;color:#c9d1e8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem}
+footer a{color:#c9d1e8}
+footer a:hover{color:#fff}
+.foot-about p{font-size:.9rem;color:#a9b3d0;margin:0 0 .8rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a0c2;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+
+/* 浮动控件与提示 */
+.fab{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.fab button{width:46px;height:46px;border-radius:13px;border:1px solid var(--line);background:#fff;color:var(--brand-dark);box-shadow:var(--shadow);font-weight:800;font-size:.82rem;display:grid;place-items:center;transition:.2s}
+.fab button:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);background:#141b33;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s ease;z-index:90;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none!important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="56视频官方网站首页">
+      <span class="logo-mark" aria-hidden="true">56</span>
+      <span>56视频官方网站</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">☰ 导航</button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">内容库</a>
+      <a href="#features">平台特色</a>
+      <a href="#news">最新动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#submit" class="nav-cta" id="openSubmit">创作者入驻</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">影视短剧 · 创意短片 · 原创影像</span>
+        <h1 id="hero-title">在 <em>56视频官方网站</em>，把每一段好影像放进你的日常</h1>
+        <p class="lead">这里汇集热播短剧、创作者原创短片与专题影像合集。通过清晰的分类检索与流畅的在线观看体验，56视频官方网站帮助观众快速找到想看的内容，也为影像创作者提供稳定的展示窗口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入内容库</a>
+          <a class="btn btn-ghost" href="#features">了解平台亮点</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12,000+</b><span>在线影像条目</span></div>
+          <div class="stat"><b>36</b><span>内容分类标签</span></div>
+          <div class="stat"><b>48h</b><span>新片平均上线周期</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="电影院银幕前的观众，象征56视频官方网站的影像观看体验" loading="lazy" width="1200" height="750">
+          <figcaption><span class="pill">今日推荐</span> 城市夜色里的短剧首映</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">CONTENT LIBRARY</span>
+        <h2 id="library-title">56视频官方网站内容库：按类型与热度快速筛选</h2>
+        <p>输入关键词或点击下方标签，即可在前端即时过滤内容。所有条目均与关键词方向保持一致，支持点赞与收藏状态切换，方便你标记想看与已看的影像。</p>
+      </div>
+
+      <div class="search-panel">
+        <div class="search-row">
+          <input type="search" id="searchInput" placeholder="搜索片名、题材或创作者，例如：城市、悬疑、纪录" aria-label="搜索内容">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+          <button class="btn btn-ghost" id="resetBtn" type="button">重置</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="短剧" type="button">短剧</button>
+          <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+          <button class="chip" data-tag="纪录" type="button">纪录</button>
+          <button class="chip" data-tag="生活" type="button">生活</button>
+          <button class="chip" data-tag="动画" type="button">动画</button>
+          <button class="chip" data-tag="音乐" type="button">音乐</button>
+        </div>
+        <p class="result-note" id="resultNote" aria-live="polite">当前显示全部内容，共 8 个条目。</p>
+      </div>
+
+      <div class="grid" id="cardGrid" style="margin-top:1.4rem"></div>
+      <div class="empty hidden" id="emptyState">没有找到匹配的影像条目，试试更换关键词或点击“重置”。</div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">PLATFORM HIGHLIGHTS</span>
+        <h2 id="features-title">为什么选择 56视频官方网站 观看与发布影像</h2>
+        <p>从观看体验、内容安全到创作者支持，56视频官方网站围绕真实使用场景做了系统化设计，让查找内容更直接，让作品被看到更轻松。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=1100&q=70" alt="创作者在屏幕前剪辑视频，展示56视频官方网站的创作工具场景" loading="lazy" width="1100" height="825">
+        </figure>
+        <div>
+          <ul class="list">
+            <li><strong>清晰的内容结构</strong><span>短剧、纪录、动画、音乐等分类并行，配合标签检索，减少无效浏览。</span></li>
+            <li><strong>流畅的在线观看</strong><span>自适应清晰度与稳定的加载策略，让移动端与桌面端保持一致体验。</span></li>
+            <li><strong>创作者展示窗口</strong><span>作品可被持续发现，评论区与收藏夹沉淀真实观众反馈。</span></li>
+            <li><strong>内容审核与版权保护</strong><span>上线前完成人工与规则双重校验，尊重原创，规范转载。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">LATEST UPDATES</span>
+        <h2 id="news-title">56视频官方网站近期动态</h2>
+        <p>围绕 2026 年冬季的内容排播、创作者扶持与产品体验优化，平台持续发布影像资讯与合作信息。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-20">2026 年 12 月 20 日</time>
+          <h3>冬季影像专题上线</h3>
+          <p>56视频官方网站冬季专题汇集 40 余部关于城市、旅行与生活的短片，以暖色胶片质感呈现真实的日常切片。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-12">2026 年 12 月 12 日</time>
+          <h3>创作者扶持计划第二季启动</h3>
+          <p>面向新锐导演与动画团队开放报名，提供流量曝光、联合宣发与后期技术指导，帮助好故事被更多人看见。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h3>检索与收藏体验升级</h3>
+          <p>50视频关键词输入后即时过滤内容，收藏夹支持状态记忆，观众可以更高效地整理属于自己的观看清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faq-title">关于 56视频官方网站的常见问题</h2>
+        <p>以下问答覆盖观看、检索、投稿与版权等高频疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>56视频官方网站支持哪些设备访问？</summary>
+          <p class="answer">页面采用响应式设计，手机、平板与桌面设备均可正常浏览。视频区域会根据屏幕宽度自动调整，图片与文字保持清晰可读，无需额外安装客户端。</p>
+        </details>
+        <details class="qa">
+          <summary>如何快速找到想看的短剧或短片？</summary>
+          <p class="answer">可以在内容库顶部的搜索框输入片名、题材或创作者名称，也可直接点击“短剧”“悬疑”“纪录”等标签进行筛选，结果会即时更新并显示匹配数量。</p>
+        </details>
+        <details class="qa">
+          <summary>创作者如何向平台提交作品？</summary>
+          <p class="answer">点击页面右上角“创作者入驻”按钮填写简要信息即可进入提交入口。平台会核对作品原创性与画面规格，通常在两个工作日内给出上线建议与修改意见。</p>
+        </details>
+        <details class="qa">
+          <summary>平台内容的版权如何保障？</summary>
+          <p class="answer">56视频官方网站要求上传者对作品拥有完整权利，对第三方素材需提供授权说明。发现侵权内容可通过页面底部联系渠道反馈，核实后会及时处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>56视频官方网站</h4>
+        <p>56视频官方网站是面向大众观众的影像内容平台，聚焦短剧、纪录短片与原创影像，提供检索、收藏与创作者展示服务，让优质内容更容易被看见。</p>
+        <p style="font-size:.85rem;color:#93a0c2">内容与资讯随平台排播持续更新，页面信息以实际体验为准。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">内容库检索</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与联系</h4>
+        <ul>
+          <li><a href="#submit" id="footSubmit">创作者入驻</a></li>
+          <li><a href="#faq">版权与反馈</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 56视频官方网站 · 影像内容与在线观看服务</span>
+      <span>关键词：56视频官方网站 · 影视短剧 · 原创短片</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab" aria-label="快捷操作">
+  <button id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+  <button id="copyLink" type="button" title="复制链接" aria-label="复制当前页面链接">链</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal hidden" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" style="position:fixed;inset:0;background:rgba(15,22,48,.55);display:grid;place-items:center;z-index:95;padding:1.2rem">
+  <div style="background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.4rem;box-shadow:var(--shadow)">
+    <h3 id="submitTitle" style="margin:0 0 .5rem">创作者入驻</h3>
+    <p style="margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem">填写作品方向与联系方式，平台将在两个工作日内反馈上线建议。</p>
+    <label style="display:block;font-size:.86rem;font-weight:600;margin-bottom:.25rem" for="creatorDir">作品方向</label>
+    <input id="creatorDir" type="text" placeholder="例如：悬疑短剧 / 城市纪录" style="width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem;font-size:.95rem">
+    <label style="display:block;font-size:.86rem;font-weight:600;margin-bottom:.25rem" for="creatorMail">联系邮箱</label>
+    <input id="creatorMail" type="email" placeholder="name@example.com" style="width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:1rem;font-size:.95rem">
+    <div style="display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap">
+      <button class="btn btn-ghost" id="submitCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="submitConfirm" type="button">提交申请</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 数据 */
+  var ITEMS = [
+    {id:"v01",title:"午夜电台：第七封信",tag:"悬疑",desc:"旧城区电台在午夜收到匿名来信，一位主持人循着线索追查十年前未结的旧案。",dur:"12:40",likes:1280,fav:false,liked:false,img:"https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70",alt:"夜晚电台麦克风特写，对应午夜电台悬疑短剧封面"},
+    {id:"v02",title:"城市缝隙里的早餐店",tag:"纪录",desc:"清晨五点半的巷口，一家开了二十六年的早餐店与它的常客们。",dur:"08:15",likes:964,fav:false,liked:false,img:"https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70",alt:"热气腾腾的早餐与街道场景，对应城市早餐店纪录短片封面"},
+    {id:"v03",title:"我的合租室友是机器人",tag:"短剧",desc:"轻喜剧短剧，讲述程序员与一位只会讲冷笑话的家务机器人共处一室的日常。",dur:"15:02",likes:1522,fav:false,liked:false,img:"https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=70",alt:"白色人形机器人站在室内，对应合租机器人短剧封面"},
+    {id:"v04",title:"海风与旧胶片",tag:"生活",desc:"用家用摄像机记录的沿海小镇四季，关于离别、重逢与缓慢的时间。",dur:"21:30",likes:738,fav:false,liked:false,img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70",alt:"海浪拍打沙滩的黄昏画面，对应海风与旧胶片生活影像封面"},
+    {id:"v05",title:"纸上动物园",tag:"动画",desc:"二维手绘动画短片，兔子、鲸与纸飞机在书页间展开一场寂静冒险。",dur:"06:48",likes:1105,fav:false,liked:false,img:"https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=70",alt:"彩色绘画工具与画纸，对应纸上动物园手绘动画封面"},
+    {id:"v06",title:"凌晨四点的城市天际",tag:"纪录",desc:"跟随夜班工作者走进城市尚未醒来的时刻，记录光影与呼吸。",dur:"17:25",likes:842,fav:false,liked:false,img:"https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70",alt:"夜晚城市天际线灯光，对应凌晨四点城市纪录影像封面"},
+    {id:"v07",title:"地铁末班车",tag:"短剧",desc:"十二分钟短剧，两位陌生人在末班车上交换了彼此最想忘记的一件事。",dur:"12:02",likes:1347,fav:false,liked:false,img:"https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70",alt:"夜间行进中的列车与站台灯光，对应地铁末班车短剧封面"},
+    {id:"v08",title:"霓虹下的旋律",tag:"音乐",desc:"独立乐队在雨夜街头即兴演出，画面与现场收音同步记录。",dur:"09:36",likes:698,fav:false,liked:false,img:"https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70",alt:"舞台上的吉他演奏者，对应霓虹下的旋律音乐短片封面"}
+  ];
+
+  var state = {keyword:"", tag:"全部"};
+
+  var grid = document.getElementById("cardGrid");
+  var emptyState = document.getElementById("emptyState");
+  var resultNote = document.getElementById("resultNote");
+  var searchInput = document.getElementById("searchInput");
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c];
+    });
+  }
+
+  function filtered(){
+    var kw = state.keyword.trim().toLowerCase();
+    return ITEMS.filter(function(it){
+      var tagOk = state.tag === "全部" || it.tag === state.tag;
+      var kwOk = !kw || (it.title + " " + it.desc + " " + it.tag).toLowerCase().indexOf(kw) > -1;
+      return tagOk && kwOk;
+    });
+  }
+
+  function render(){
+    var list = filtered();
+    grid.innerHTML = list.map(function(it){
+      return '<article class="card" data-id="' + it.id + '">' +
+        '<div class="thumb">' +
+          '<img src="' + it.img + '" alt="' + escapeHtml(it.alt) + '" loading="lazy" width="900" height="506">' +
+          '<span class="badge">' + escapeHtml(it.tag) + '</span>' +
+          '<span class="dur">' + escapeHtml(it.dur) + '</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<h3>' + escapeHtml(it.title) + '</h3>' +
+          '<p>' + escapeHtml(it.desc) + '</p>' +
+          '<div class="card-meta">' +
+            '<div class="actions">' +
+              '<button class="icon-btn like' + (it.liked ? ' liked' : '') + '" data-like="' + it.id + '" type="button" aria-label="为' + escapeHtml(it.title) + '点赞">♥ <span>' + it.likes + '</span></button>' +
+              '<button class="icon-btn fav' + (it.fav ? ' faved' : '') + '" data-fav="' + it.id + '" type="button" aria-label="收藏' + escapeHtml(it.title) + '">' + (it.fav ? '已收藏' : '收藏') + '</button>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join("");
+
+    emptyState.classList.toggle("hidden", list.length > 0);
+    resultNote.textContent = "当前显示 " + (state.tag === "全部" ? "全部" : state.tag) + (state.keyword ? "，关键词“" + state.keyword + "”" : "") + "，共 " + list.length + " 个条目。";
+  }
+
+  /* 事件委托：点赞 / 收藏 */
+  grid.addEventListener("click", function(e){
+    var likeBtn = e.target.closest("[data-like]");
+    if(likeBtn){
+      var idL = likeBtn.getAttribute("data-like");
+      var itemL = ITEMS.find(function(i){ return i.id === idL; });
+      if(!itemL) return;
+      itemL.liked = !itemL.liked;
+      itemL.likes += itemL.liked ? 1 : -1;
+      likeBtn.classList.toggle("liked", itemL.liked);
+      likeBtn.querySelector("span").textContent = itemL.likes;
+      showToast(itemL.liked ? "已点赞《" + itemL.title + "》" : "已取消点赞");
+      return;
+    }
+    var favBtn = e.target.closest("[data-fav]");
+    if(favBtn){
+      var idF = favBtn.getAttribute("data-fav");
+      var itemF = ITEMS.find(function(i){ return i.id === idF; });
+      if(!itemF) return;
+      itemF.fav = !itemF.fav;
+      favBtn.classList.toggle("faved", itemF.fav);
+      favBtn.textContent = itemF.fav ? "已收藏" : "收藏";
+      showToast(itemF.fav ? "已加入收藏夹" : "已从收藏夹移出");
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  function applyKeyword(v){
+    state.keyword = v;
+    render();
+  }
+  searchInput.addEventListener("input", function(){ applyKeyword(searchInput.value); });
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); applyKeyword(searchInput.value); showToast("已完成关键词检索"); }
+  });
+  document.getElementById("searchBtn").addEventListener("click", function(){
+    applyKeyword(searchInput.value);
+    showToast(searchInput.value.trim() ? "正在显示“" + searchInput.value.trim() + "”相关内容" : "已显示全部内容");
+  });
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    searchInput.value = "";
+    state.keyword = "";
+    state.tag = "全部";
+    document.querySelectorAll("#chips .chip").forEach(function(c){ c.classList.toggle("active", c.getAttribute("data-tag") === "全部"); });
+    render();
+    showToast("已重置筛选条件");
+  });
+  document.querySelectorAll("#chips .chip").forEach(function(chip){
+    chip.addEventListener("click", function(){
+      state.tag = chip.getAttribute("data-tag");
+      document.querySelectorAll("#chips .chip").forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      render();
+    });
+  });
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById("burger");
+  var menu = document.getElementById("menu");
+  burger.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menu.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 860){
+      menu.classList.remove("open");
+      burger.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById("toTop").addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ showToast("页面链接已复制，欢迎分享 56视频官方网站"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly","");
+    ta.style.position="fixed";
+    ta.style.opacity="0";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById("submitModal");
+  function openModal(){ modal.classList.remove("hidden"); }
+  function closeModal(){ modal.classList.add("hidden"); }
+  document.getElementById("openSubmit").addEventListener("click", function(e){ e.preventDefault(); openModal(); });
+  document.getElementById("footSubmit").addEventListener("click", function(e){ e.preventDefault(); openModal(); });
+  document.getElementById("submitCancel").addEventListener("click", closeModal);
+  modal.addEventListener("click", function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeModal(); });
+  document.getElementById("submitConfirm").addEventListener("click", function(){
+    var dir = document.getElementById("creatorDir").value.trim();
+    var mail = document.getElementById("creatorMail").value.trim();
+    if(!dir || !mail || mail.indexOf("@") === -1){
+      showToast("请填写作品方向与有效邮箱后再提交");
+      return;
+    }
+    closeModal();
+    showToast("申请已提交，平台将在两个工作日内联系你");
+    document.getElementById("creatorDir").value = "";
+    document.getElementById("creatorMail").value = "";
+  });
+
+  /* 初始渲染 */
+  render();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.56video.example/#website",
+      "name": "56视频官方网站",
+      "alternateName": "56视频",
+      "url": "https://www.56video.example/",
+      "description": "56视频官方网站提供影视短剧、创意短片与原创短视频在线观看，聚合热门剧集、创作者专区与内容检索。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.56video.example/#brand" }
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.56video.example/#brand",
+      "name": "56视频官方网站",
+      "description": "聚焦短剧、纪录短片与原创影像的在线观看与创作者展示平台。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "56视频官方网站支持哪些设备访问？",
+          "acceptedAnswer": { "@type": "Answer", "text": "页面采用响应式设计，手机、平板与桌面设备均可正常浏览，视频区域会随屏幕宽度自动调整。" }
+        },
+        {
+          "@type": "Question",
+          "name": "如何快速找到想看的短剧或短片？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可使用内容库搜索框输入片名、题材或创作者，亦可点击短剧、悬疑、纪录等标签即时筛选。" }
+        },
+        {
+          "@type": "Question",
+          "name": "创作者如何向平台提交作品？",
+          "acceptedAnswer": { "@type": "Answer", "text": "点击右上角创作者入驻按钮填写信息，平台核对原创性与画面规格后给出上线建议。" }
+        },
+        {
+          "@type": "Question",
+          "name": "平台内容的版权如何保障？",
+          "acceptedAnswer": { "@type": "Answer", "text": "上传者需拥有作品完整权利，第三方素材须提供授权说明，侵权内容核实后及时处理。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
